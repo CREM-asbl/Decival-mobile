@@ -17,21 +17,21 @@
     "version:bump": "node scripts/bump-version.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "^11.2.0",
+    "@astrojs/node": "^11.2.1",
     "@astrojs/vue": "^7.1.7",
     "@heroicons/react": "^2.2.0",
     "@nanostores/vue": "^1.1.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "astrojs-service-worker": "^2.0.3",
     "canvas-confetti": "^1.9.4",
-    "firebase": "^13.5.0",
-    "firebase-admin": "^14.6.0",
+    "firebase": "^13.5.1",
+    "firebase-admin": "^14.7.0",
     "nanoid": "^6.0.2",
     "nanostores": "^1.5.5",
-    "nodemailer": "^10.6.6",
+    "nodemailer": "^10.6.7",
     "tailwindcss": "^4.3.5",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -40,8 +40,8 @@
     "@testing-library/jest-dom": "^8.0.0",
     "@types/canvas-confetti": "^1.9.0",
     "firebase-tools": "^15.39.0",
-    "jsdom": "^31.2.0",
-    "rimraf": "^6.1.4",
+    "jsdom": "^31.3.0",
+    "rimraf": "^6.1.5",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }
