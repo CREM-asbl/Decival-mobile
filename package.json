@@ -17,12 +17,12 @@
     "version:bump": "node scripts/bump-version.mjs"
   },
   "dependencies": {
-    "@astrojs/node": "^11.2.1",
+    "@astrojs/node": "^11.2.2",
     "@astrojs/vue": "^7.1.7",
     "@heroicons/react": "^2.2.0",
     "@nanostores/vue": "^1.1.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "astrojs-service-worker": "^2.0.3",
     "canvas-confetti": "^1.9.4",
     "firebase": "^13.5.1",
@@ -41,7 +41,7 @@
     "@types/canvas-confetti": "^1.9.0",
     "firebase-tools": "^16.0.1",
     "jsdom": "^31.3.0",
-    "rimraf": "^6.1.5",
+    "rimraf": "^6.1.6",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }
