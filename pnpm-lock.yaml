@@ -50,8 +50,8 @@ importers:
         specifier: ^1.5.5
         version: 1.5.5
       nodemailer:
-        specifier: ^10.6.7
-        version: 10.6.7
+        specifier: ^11.2.0
+        version: 11.2.0
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -5172,8 +5172,8 @@ packages:
     resolution: {integrity: sha512-mIrE/Cw9y+9Au6dS5vDKDhQza9YvG6w+ZrS6X+ZzA7yFW/soAeaups4Qzn1bL6g5FVy8WtP79+0j82oPIbqRjQ==}
     engines: {node: '>=18'}
 
-  nodemailer@10.6.7:
-    resolution: {integrity: sha512-oM3qCUHeOdWD7Y88IymeI/zl33dbg585hKl49e1inGhb5Z9fSOGSdrXXTCkbw6389t6Dhwf369nyF1z2tGnvLQ==}
+  nodemailer@11.2.0:
+    resolution: {integrity: sha512-JZ4P/tTPelOob20ST41L/4VxkE8PST2lAgTSPsWds0mzy0tT/k3gT7tQiAYrhT72YHIY5wgx4qGGNM/pQgT6Tg==}
     engines: {node: '>=20.0.0'}
 
   nopt@10.0.1:
@@ -12548,7 +12548,7 @@ snapshots:
 
   node-releases@2.0.55: {}
 
-  nodemailer@10.6.7: {}
+  nodemailer@11.2.0: {}
 
   nopt@10.0.1:
     dependencies:
